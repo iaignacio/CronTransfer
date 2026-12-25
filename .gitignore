@@ -1,3 +1,4 @@
+# Secretos y configuración local
 .env
 __pycache__/
 *.pyc
